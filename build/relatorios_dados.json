@@ -1,6 +1,6 @@
 {
-  "generated_at": "02/12/2026 22:06",
-  "generated_at_iso": "2026-12-02T22:06:50.113590-03:00",
+  "generated_at": "04/12/2026 00:36",
+  "generated_at_iso": "2026-12-04T00:36:33.873323-03:00",
   "fonte": "Números brutos agregados a partir do funil (mídia paga × Leads) — insumo para a Routine do Claude escrever build/relatorios.json (Insights de Tráfego). Sem interpretação/texto aqui, só aritmética.",
   "params": {
     "tax_factor": 1.13806,
@@ -15,8 +15,8 @@
     "hoje": {
       "label": "Hoje",
       "range": {
-        "start": "2026-12-02",
-        "end": "2026-12-02"
+        "start": "2026-12-04",
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -47,7 +47,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "Hoje",
-        "periodo_range": "02/12/2026 a 02/12/2026",
+        "periodo_range": "04/12/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -106,8 +106,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-12-01",
-            "end": "2026-12-01"
+            "start": "2026-12-03",
+            "end": "2026-12-03"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -234,8 +234,8 @@
     "ontem": {
       "label": "Ontem",
       "range": {
-        "start": "2026-12-01",
-        "end": "2026-12-01"
+        "start": "2026-12-03",
+        "end": "2026-12-03"
       },
       "totais": {
         "spend": 0.0,
@@ -266,7 +266,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "Ontem",
-        "periodo_range": "01/12/2026 a 01/12/2026",
+        "periodo_range": "03/12/2026 a 03/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -325,8 +325,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-11-30",
-            "end": "2026-11-30"
+            "start": "2026-12-02",
+            "end": "2026-12-02"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -453,8 +453,8 @@
     "3d": {
       "label": "3 dias",
       "range": {
-        "start": "2026-11-30",
-        "end": "2026-12-02"
+        "start": "2026-12-02",
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -485,7 +485,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "3 dias",
-        "periodo_range": "30/11/2026 a 02/12/2026",
+        "periodo_range": "02/12/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -544,8 +544,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-11-27",
-            "end": "2026-11-29"
+            "start": "2026-11-29",
+            "end": "2026-12-01"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -672,8 +672,8 @@
     "7d": {
       "label": "7 dias",
       "range": {
-        "start": "2026-11-26",
-        "end": "2026-12-02"
+        "start": "2026-11-28",
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -704,7 +704,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "7 dias",
-        "periodo_range": "26/11/2026 a 02/12/2026",
+        "periodo_range": "28/11/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -763,8 +763,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-11-19",
-            "end": "2026-11-25"
+            "start": "2026-11-21",
+            "end": "2026-11-27"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -891,8 +891,8 @@
     "14d": {
       "label": "14 dias",
       "range": {
-        "start": "2026-11-19",
-        "end": "2026-12-02"
+        "start": "2026-11-21",
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -923,7 +923,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "14 dias",
-        "periodo_range": "19/11/2026 a 02/12/2026",
+        "periodo_range": "21/11/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -982,8 +982,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-11-05",
-            "end": "2026-11-18"
+            "start": "2026-11-07",
+            "end": "2026-11-20"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -1110,8 +1110,8 @@
     "30d": {
       "label": "30 dias",
       "range": {
-        "start": "2026-11-03",
-        "end": "2026-12-02"
+        "start": "2026-11-05",
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -1142,7 +1142,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "30 dias",
-        "periodo_range": "03/11/2026 a 02/12/2026",
+        "periodo_range": "05/11/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -1201,8 +1201,8 @@
         },
         "periodo_anterior": {
           "range": {
-            "start": "2026-10-04",
-            "end": "2026-11-02"
+            "start": "2026-10-06",
+            "end": "2026-11-04"
           },
           "metodo": "período imediatamente anterior, mesma duração",
           "totais": {
@@ -1330,7 +1330,7 @@
       "label": "Este mês",
       "range": {
         "start": "2026-12-01",
-        "end": "2026-12-02"
+        "end": "2026-12-04"
       },
       "totais": {
         "spend": 0.0,
@@ -1361,7 +1361,7 @@
       },
       "whatsapp_numeros": {
         "periodo_label": "Este mês",
-        "periodo_range": "01/12/2026 a 02/12/2026",
+        "periodo_range": "01/12/2026 a 04/12/2026",
         "gasto": "R$ 0,00",
         "cpm": "—",
         "ctr": "—",
@@ -1421,9 +1421,9 @@
         "periodo_anterior": {
           "range": {
             "start": "2026-11-01",
-            "end": "2026-11-02"
+            "end": "2026-11-04"
           },
-          "metodo": "mesmo intervalo de dias (1–2) do mês anterior",
+          "metodo": "mesmo intervalo de dias (1–4) do mês anterior",
           "totais": {
             "spend": 0.0,
             "impr": 0,
